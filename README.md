@@ -1,7 +1,7 @@
 # MAMILE-UNI
-## Associated Publications
+## Associated Publications (Please cite the paper if you are using any part of this study.)
 
-Wang et al. (Under submission) Data efficient deep learning for malignancy detection using cytology or cell block whole slide images
+Wang, CW., Chu, TC., Wu, TK. et al. Deep learning for malignancy and tumor origin prediction using cytology or histopathology whole slide images. npj Digit. Med. (2026). https://doi.org/10.1038/s41746-026-02359-1
 
 ## Setup
 
